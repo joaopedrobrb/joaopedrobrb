@@ -1,20 +1,20 @@
-### João Pedro Barbosa 
+# João Pedro Barbosa
 
-Hello there!
+Data Engineer / Software Engineer focused on data platforms, ETL pipelines, and analytics infrastructure.
 
-Data Engineer focused on Big Data processing.
+I work mainly with Python, SQL, Apache Airflow, Kafka, Kubernetes, Spark, and Apache Iceberg, building systems for large-scale data processing and internal analytics.
 
-<!--
-**joaopedrobrb/joaopedrobrb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Most of my day-to-day work is in private repositories, so this profile highlights public projects that reflect the same areas: data engineering, orchestration, streaming, and analytics tooling.
 
-Here are some ideas to get you started:
+## Current focus
+- Data platforms and workflow orchestration
+- Batch and real-time pipelines
+- Python tooling for data applications
+- Analytics infrastructure and data modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python, SQL, PySpark, Airflow, Kafka, Kubernetes, Docker, Apache Iceberg, Trino, SQL Server, PostgreSQL, GCP, AWS
+
+## Links
+- LinkedIn: [linkedin.com/in/joaopdbarbosa](https://linkedin.com/in/joaopdbarbosa)
+- Email: joaopedro.brb@gmail.com
